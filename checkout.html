@@ -1,0 +1,447 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Checkout - Lumina</title>
+  <meta name="description" content="Complete your purchase with Lumina's fast, secure 256-bit encrypted checkout.">
+  <meta name="keywords" content="Lumina checkout, secure payment, shipping address, order confirmation">
+  
+  <meta property="og:title" content="Secure Checkout - Lumina">
+  <meta property="og:description" content="Complete your purchase securely at Lumina.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lumina.com/checkout.html">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="lumina-header py-3">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between">
+        
+        <!-- Brand Logo -->
+        <a href="index.html" class="brand-logo text-decoration-none">
+          <div class="brand-icon">
+            <i class="bi bi-asterisk"></i>
+          </div>
+          <span>Lumina</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="d-none d-lg-flex align-items-center gap-1">
+          <a href="index.html" class="nav-link-custom">Home</a>
+          <a href="shop.html" class="nav-link-custom">Shop</a>
+          
+          <div class="dropdown">
+            <a class="nav-link-custom dropdown-toggle text-decoration-none" href="categories.html" id="categoriesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Categories
+            </a>
+            <ul class="dropdown-menu dropdown-menu-custom shadow-sm" aria-labelledby="categoriesDropdown">
+              <li><a class="dropdown-item dropdown-item-custom" href="categories.html"><i class="bi bi-grid"></i> All Categories</a></li>
+              <li><hr class="dropdown-divider my-1"></li>
+              <li><a class="dropdown-item dropdown-item-custom" href="home-living.html"><i class="bi bi-house-door"></i> Home &amp; Living</a></li>
+              <li><a class="dropdown-item dropdown-item-custom" href="fashion.html"><i class="bi bi-bag"></i> Fashion</a></li>
+              <li><a class="dropdown-item dropdown-item-custom" href="tech-gadgets.html"><i class="bi bi-laptop"></i> Tech &amp; Gadgets</a></li>
+            </ul>
+          </div>
+
+          <a href="about.html" class="nav-link-custom">About</a>
+          <a href="blog.html" class="nav-link-custom">Blog</a>
+          <a href="contact.html" class="nav-link-custom">Contact</a>
+        </nav>
+
+        <!-- Right Header Actions -->
+        <div class="d-flex align-items-center gap-2">
+          <!-- Search Trigger Button -->
+          <button class="header-action-btn" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search">
+            <i class="bi bi-search"></i>
+          </button>
+
+          <!-- Cart Button -->
+          <a href="cart.html" class="header-action-btn text-decoration-none" aria-label="Cart">
+            <i class="bi bi-bag"></i>
+            <span class="cart-count-badge">0</span>
+          </a>
+
+          <!-- Account Button -->
+          <a href="account.html" class="header-action-btn text-decoration-none" aria-label="Account" title="Account">
+            <i class="bi bi-person"></i>
+          </a>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button class="header-action-btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open Navigation">
+            <i class="bi bi-list fs-5"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas Navigation Drawer -->
+  <div class="offcanvas offcanvas-start offcanvas-custom" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <a href="index.html" class="brand-logo text-decoration-none">
+        <div class="brand-icon">
+          <i class="bi bi-asterisk"></i>
+        </div>
+        <span>Lumina</span>
+      </a>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-4">
+      <div class="d-flex flex-column gap-1 mb-4">
+        <a href="index.html" class="mobile-nav-link"><span>Home</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        <a href="shop.html" class="mobile-nav-link"><span>Shop All</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        
+        <div class="accordion accordion-flush" id="mobileCategoriesAccordion">
+          <div class="accordion-item border-0">
+            <h2 class="accordion-header" id="headingCategories">
+              <button class="accordion-button collapsed px-3 py-3 fw-semibold bg-transparent" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCategories" aria-expanded="false" aria-controls="collapseCategories">
+                Categories
+              </button>
+            </h2>
+            <div id="collapseCategories" class="accordion-collapse collapse" aria-labelledby="headingCategories" data-bs-parent="#mobileCategoriesAccordion">
+              <div class="accordion-body p-0 ps-3">
+                <a href="categories.html" class="mobile-nav-link py-2 text-sm">All Categories</a>
+                <a href="home-living.html" class="mobile-nav-link py-2 text-sm">Home &amp; Living</a>
+                <a href="fashion.html" class="mobile-nav-link py-2 text-sm">Fashion</a>
+                <a href="tech-gadgets.html" class="mobile-nav-link py-2 text-sm">Tech &amp; Gadgets</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="about.html" class="mobile-nav-link"><span>About</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        <a href="blog.html" class="mobile-nav-link"><span>Blog</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        <a href="contact.html" class="mobile-nav-link"><span>Contact</span> <i class="bi bi-chevron-right text-muted"></i></a>
+      </div>
+
+      <div class="border-top pt-3">
+        <div class="text-xs fw-bold text-uppercase text-muted mb-2">Direct Contact</div>
+        <div class="text-sm text-muted mb-1"><i class="bi bi-envelope me-2 text-primary"></i> mushfiqurrahmanjitu905@gmail.com</div>
+        <div class="text-sm text-muted"><i class="bi bi-telephone me-2 text-primary"></i> +8801979788761</div>
+      </div>
+    </div>
+  </div>
+
+  <main class="py-5">
+    <div class="container">
+      
+      <!-- Progress Stepper Indicator -->
+      <div class="checkout-stepper">
+        <div class="step-item active">
+          <div class="step-number">1</div>
+          <span>Information</span>
+        </div>
+        <div class="step-divider"></div>
+        <div class="step-item active">
+          <div class="step-number">2</div>
+          <span>Shipping</span>
+        </div>
+        <div class="step-divider"></div>
+        <div class="step-item active">
+          <div class="step-number">3</div>
+          <span>Payment</span>
+        </div>
+      </div>
+
+      <form id="placeOrderForm">
+        <div class="row g-5">
+          
+          <!-- Left Column: Checkout Inputs -->
+          <div class="col-lg-7">
+            
+            <!-- Section 1: Contact Information -->
+            <div class="checkout-card">
+              <h2 class="fs-5 fw-bold mb-3"><i class="bi bi-person-lines-fill text-primary me-2"></i> Contact Information</h2>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="contactEmail" class="form-label-custom">Email Address</label>
+                  <input type="email" id="contactEmail" class="form-control-custom" placeholder="you@domain.com" required value="customer@lumina.com">
+                </div>
+                <div class="col-12">
+                  <label for="contactPhone" class="form-label-custom">Phone / Mobile Number</label>
+                  <input type="tel" id="contactPhone" class="form-control-custom" placeholder="+880 1979 788761" required value="+8801979788761">
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 2: Shipping Address -->
+            <div class="checkout-card">
+              <h2 class="fs-5 fw-bold mb-3"><i class="bi bi-geo-alt-fill text-primary me-2"></i> Shipping Address</h2>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="firstName" class="form-label-custom">First Name</label>
+                  <input type="text" id="firstName" class="form-control-custom" placeholder="Jane" required value="Mushfiqur">
+                </div>
+                <div class="col-md-6">
+                  <label for="lastName" class="form-label-custom">Last Name</label>
+                  <input type="text" id="lastName" class="form-control-custom" placeholder="Doe" required value="Rahman">
+                </div>
+                <div class="col-12">
+                  <label for="streetAddress" class="form-label-custom">Street Address</label>
+                  <input type="text" id="streetAddress" class="form-control-custom" placeholder="124 Minimalist Way" required value="House 24, Road 7, Banani">
+                </div>
+                <div class="col-md-6">
+                  <label for="city" class="form-label-custom">City</label>
+                  <input type="text" id="city" class="form-control-custom" placeholder="Dhaka" required value="Dhaka">
+                </div>
+                <div class="col-md-6">
+                  <label for="postalCode" class="form-label-custom">Postal / ZIP Code</label>
+                  <input type="text" id="postalCode" class="form-control-custom" placeholder="1213" required value="1213">
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 3: Shipping Method Selection -->
+            <div class="checkout-card">
+              <h2 class="fs-5 fw-bold mb-3"><i class="bi bi-truck text-primary me-2"></i> Shipping Method</h2>
+              
+              <div class="shipping-option-card selected" data-cost="0.00">
+                <div class="d-flex align-items-center gap-3">
+                  <input type="radio" name="shippingMethod" id="shipStandard" checked>
+                  <div>
+                    <div class="fw-bold text-dark text-sm">Standard Eco Delivery</div>
+                    <div class="text-xs text-muted">3-5 business days &bull; Carbon-neutral</div>
+                  </div>
+                </div>
+                <span class="fw-bold text-success text-sm">FREE</span>
+              </div>
+
+              <div class="shipping-option-card" data-cost="15.00">
+                <div class="d-flex align-items-center gap-3">
+                  <input type="radio" name="shippingMethod" id="shipExpress">
+                  <div>
+                    <div class="fw-bold text-dark text-sm">Express Priority Air</div>
+                    <div class="text-xs text-muted">1-2 business days &bull; Insured dispatch</div>
+                  </div>
+                </div>
+                <span class="fw-bold text-dark text-sm">$15.00</span>
+              </div>
+            </div>
+
+            <!-- Section 4: Payment Method -->
+            <div class="checkout-card">
+              <h2 class="fs-5 fw-bold mb-3"><i class="bi bi-credit-card-2-front-fill text-primary me-2"></i> Payment Method</h2>
+
+              <div class="payment-tabs-row">
+                <button type="button" class="payment-tab-btn active" data-method="card">
+                  <i class="bi bi-credit-card"></i> Credit Card
+                </button>
+                <button type="button" class="payment-tab-btn" data-method="paypal">
+                  <i class="bi bi-paypal"></i> PayPal
+                </button>
+                <button type="button" class="payment-tab-btn" data-method="applepay">
+                  <i class="bi bi-apple"></i> Apple Pay
+                </button>
+              </div>
+
+              <div id="cardPaymentFields" class="row g-3">
+                <div class="col-12">
+                  <label for="cardNumber" class="form-label-custom">Card Number</label>
+                  <input type="text" id="cardNumber" class="form-control-custom" placeholder="4242 &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; 4242" required value="4242 8888 9999 4242">
+                </div>
+                <div class="col-md-6">
+                  <label for="cardExpiry" class="form-label-custom">Expiry Date</label>
+                  <input type="text" id="cardExpiry" class="form-control-custom" placeholder="MM / YY" required value="12/28">
+                </div>
+                <div class="col-md-6">
+                  <label for="cardCvc" class="form-label-custom">CVC / Security Code</label>
+                  <input type="text" id="cardCvc" class="form-control-custom" placeholder="123" required value="888">
+                </div>
+              </div>
+
+              <div id="alternatePaymentMsg" class="d-none py-3 text-center text-muted">
+                You will be securely redirected to <strong id="alternateMethodName">PayPal</strong> to complete your transaction authorization.
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Sticky Order Summary -->
+          <div class="col-lg-5">
+            <div class="order-summary-sidebar">
+              <h2 class="fs-5 fw-bold mb-3">Order Review</h2>
+              
+              <div id="checkoutMiniCartList" class="mb-3 border-bottom pb-2">
+                <!-- Populated via checkout.js -->
+              </div>
+
+              <div class="d-flex justify-content-between mb-2 text-sm">
+                <span class="text-muted">Subtotal</span>
+                <span id="checkoutSubtotal" class="fw-bold">$0.00</span>
+              </div>
+
+              <div class="d-flex justify-content-between mb-2 text-sm">
+                <span class="text-muted">Shipping</span>
+                <span id="checkoutShipping" class="fw-bold text-success">FREE</span>
+              </div>
+
+              <div class="d-flex justify-content-between mb-2 text-sm">
+                <span class="text-muted">Estimated Tax (8%)</span>
+                <span id="checkoutTax" class="fw-bold">$0.00</span>
+              </div>
+
+              <div class="d-flex justify-content-between border-top pt-3 mt-3 fs-5 fw-bold">
+                <span>Total Due</span>
+                <span id="checkoutTotal" class="text-primary">$0.00</span>
+              </div>
+
+              <div class="mt-4">
+                <button type="submit" class="btn btn-primary-lumina w-100 py-3">
+                  <i class="bi bi-lock-fill"></i> Complete Order
+                </button>
+              </div>
+
+              <div class="text-center mt-3">
+                <span class="text-xs text-muted"><i class="bi bi-shield-check text-success"></i> 256-Bit Bank Grade SSL Encryption</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </form>
+
+    </div>
+  </main>
+
+  <!-- Order Success Modal -->
+  <div class="modal fade" id="orderSuccessModal" tabindex="-1" aria-labelledby="orderSuccessModalLabel" aria-hidden="true" data-bs-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-search-content p-4 text-center">
+        <div class="text-success display-4 mb-3">
+          <i class="bi bi-check-circle-fill"></i>
+        </div>
+        <h3 class="fw-bold mb-2">Order Confirmed!</h3>
+        <p class="text-muted mb-3">
+          Thank you for choosing Lumina. We have received your order and sent a confirmation invoice to your email.
+        </p>
+        <div class="bg-light p-3 rounded-3 mb-4 text-sm">
+          <strong>Order Reference:</strong> <span id="confirmedOrderNum" class="text-primary fw-bold font-monospace"></span>
+        </div>
+        <a href="index.html" class="btn btn-primary-lumina w-100">
+          Return to Home
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Component -->
+  <footer class="lumina-footer">
+    <div class="container">
+      <div class="row g-5">
+        
+        <!-- Left Column: Brand / About -->
+        <div class="col-lg-4 col-md-6">
+          <a href="index.html" class="brand-logo text-decoration-none mb-3">
+            <div class="brand-icon">
+              <i class="bi bi-asterisk"></i>
+            </div>
+            <span>Lumina</span>
+          </a>
+          <div class="footer-tagline">Thoughtfully Curated Goods for Everyday Living</div>
+          <p class="footer-promise">
+            Bringing serenity, tactile joy, and functional elegance to everyday homes through enduring materials and mindful craftsmanship.
+          </p>
+        </div>
+
+        <!-- Middle Column: Quick Links -->
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-col-title">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+
+        <!-- Right Column: Contact & Social -->
+        <div class="col-lg-4 col-md-12">
+          <div class="footer-col-title">Contact &amp; Connect</div>
+          <div class="footer-contact-item">
+            <i class="bi bi-envelope"></i>
+            <a href="mailto:mushfiqurrahmanjitu905@gmail.com">mushfiqurrahmanjitu905@gmail.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-telephone"></i>
+            <a href="tel:+8801979788761">+8801979788761</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-whatsapp"></i>
+            <a href="https://wa.me/8801979788761" target="_blank" rel="noopener noreferrer">WhatsApp: +8801979788761</a>
+          </div>
+
+          <div class="social-links-row">
+            <a href="https://www.facebook.com/profile.php?id=61593615472090" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/mr.jitu.905/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.threads.com/@mr.jitu.905" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Threads">
+              <i class="bi bi-threads"></i>
+            </a>
+            <a href="https://x.com/mrjitu905" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/mrjitu905/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://github.com/mr-jitu-905" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="footer-bottom-bar d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+        <div>&copy; 2026 Lumina. All rights reserved.</div>
+        <div class="footer-developer-credit">
+          This website is developed by <a href="https://jitu.gitlinkitsolutions.com/" target="_blank" rel="noopener noreferrer">Mushfiqur Rahman Jitu</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-search-content p-4">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <h5 class="fw-bold mb-0">Search Lumina Catalog</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="search-input-box mb-3">
+          <i class="bi bi-search search-icon-inside"></i>
+          <input type="text" id="siteSearchInput" placeholder="Search for chairs, vases, cotton tees, gadgets..." autocomplete="off">
+        </div>
+        <div id="searchResultsContainer" class="mt-2" style="max-height: 320px; overflow-y: auto;">
+          <p class="text-muted text-center py-4 mb-0">Type at least 2 characters to search products...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container-custom"></div>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

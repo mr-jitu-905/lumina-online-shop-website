@@ -1,0 +1,424 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frequently Asked Questions - Lumina</title>
+  <meta name="description" content="Find answers to common questions regarding Lumina shipping, 30-day returns, warranty, material care, and secure payments.">
+  <meta name="keywords" content="Lumina FAQ, shipping times, return policy, product care, customer support">
+  
+  <meta property="og:title" content="Frequently Asked Questions - Lumina">
+  <meta property="og:description" content="Find answers to common questions regarding shipping, returns, warranty, and care.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lumina.com/faq.html">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/faq.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="lumina-header py-3">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between">
+        
+        <!-- Brand Logo -->
+        <a href="index.html" class="brand-logo text-decoration-none">
+          <div class="brand-icon">
+            <i class="bi bi-asterisk"></i>
+          </div>
+          <span>Lumina</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="d-none d-lg-flex align-items-center gap-1">
+          <a href="index.html" class="nav-link-custom">Home</a>
+          <a href="shop.html" class="nav-link-custom">Shop</a>
+          
+          <div class="dropdown">
+            <a class="nav-link-custom dropdown-toggle text-decoration-none" href="categories.html" id="categoriesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Categories
+            </a>
+            <ul class="dropdown-menu dropdown-menu-custom shadow-sm" aria-labelledby="categoriesDropdown">
+              <li><a class="dropdown-item dropdown-item-custom" href="categories.html"><i class="bi bi-grid"></i> All Categories</a></li>
+              <li><hr class="dropdown-divider my-1"></li>
+              <li><a class="dropdown-item dropdown-item-custom" href="home-living.html"><i class="bi bi-house-door"></i> Home &amp; Living</a></li>
+              <li><a class="dropdown-item dropdown-item-custom" href="fashion.html"><i class="bi bi-bag"></i> Fashion</a></li>
+              <li><a class="dropdown-item dropdown-item-custom" href="tech-gadgets.html"><i class="bi bi-laptop"></i> Tech &amp; Gadgets</a></li>
+            </ul>
+          </div>
+
+          <a href="about.html" class="nav-link-custom">About</a>
+          <a href="blog.html" class="nav-link-custom">Blog</a>
+          <a href="contact.html" class="nav-link-custom">Contact</a>
+        </nav>
+
+        <!-- Right Header Actions -->
+        <div class="d-flex align-items-center gap-2">
+          <!-- Search Trigger Button -->
+          <button class="header-action-btn" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search">
+            <i class="bi bi-search"></i>
+          </button>
+
+          <!-- Cart Button -->
+          <a href="cart.html" class="header-action-btn text-decoration-none" aria-label="Cart">
+            <i class="bi bi-bag"></i>
+            <span class="cart-count-badge">0</span>
+          </a>
+
+          <!-- Account Button -->
+          <a href="account.html" class="header-action-btn text-decoration-none" aria-label="Account" title="Account">
+            <i class="bi bi-person"></i>
+          </a>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button class="header-action-btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open Navigation">
+            <i class="bi bi-list fs-5"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas Navigation Drawer -->
+  <div class="offcanvas offcanvas-start offcanvas-custom" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <a href="index.html" class="brand-logo text-decoration-none">
+        <div class="brand-icon">
+          <i class="bi bi-asterisk"></i>
+        </div>
+        <span>Lumina</span>
+      </a>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-4">
+      <div class="d-flex flex-column gap-1 mb-4">
+        <a href="index.html" class="mobile-nav-link"><span>Home</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        <a href="shop.html" class="mobile-nav-link"><span>Shop All</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        
+        <div class="accordion accordion-flush" id="mobileCategoriesAccordion">
+          <div class="accordion-item border-0">
+            <h2 class="accordion-header" id="headingCategories">
+              <button class="accordion-button collapsed px-3 py-3 fw-semibold bg-transparent" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCategories" aria-expanded="false" aria-controls="collapseCategories">
+                Categories
+              </button>
+            </h2>
+            <div id="collapseCategories" class="accordion-collapse collapse" aria-labelledby="headingCategories" data-bs-parent="#mobileCategoriesAccordion">
+              <div class="accordion-body p-0 ps-3">
+                <a href="categories.html" class="mobile-nav-link py-2 text-sm">All Categories</a>
+                <a href="home-living.html" class="mobile-nav-link py-2 text-sm">Home &amp; Living</a>
+                <a href="fashion.html" class="mobile-nav-link py-2 text-sm">Fashion</a>
+                <a href="tech-gadgets.html" class="mobile-nav-link py-2 text-sm">Tech &amp; Gadgets</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="about.html" class="mobile-nav-link"><span>About</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        <a href="blog.html" class="mobile-nav-link"><span>Blog</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        <a href="contact.html" class="mobile-nav-link"><span>Contact</span> <i class="bi bi-chevron-right text-muted"></i></a>
+      </div>
+
+      <div class="border-top pt-3">
+        <div class="text-xs fw-bold text-uppercase text-muted mb-2">Direct Contact</div>
+        <div class="text-sm text-muted mb-1"><i class="bi bi-envelope me-2 text-primary"></i> mushfiqurrahmanjitu905@gmail.com</div>
+        <div class="text-sm text-muted"><i class="bi bi-telephone me-2 text-primary"></i> +8801979788761</div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- FAQ Hero Banner -->
+    <section class="faq-hero-section">
+      <div class="container">
+        <h1 class="faq-hero-title">Frequently Asked Questions</h1>
+        <p class="faq-hero-subtitle">
+          Everything you need to know about our products, global carbon-neutral shipping, 30-day returns, and warranties.
+        </p>
+
+        <!-- Live FAQ Search Box -->
+        <div class="faq-search-box">
+          <i class="bi bi-search faq-search-icon"></i>
+          <input type="text" id="faqSearchInput" placeholder="Search questions (e.g. shipping, returns, warranty, care)..." autocomplete="off">
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Groups -->
+    <section class="py-5">
+      <div class="container max-w-800 mx-auto" style="max-width: 860px;">
+        
+        <!-- Group 1: Orders & Shipping -->
+        <div class="faq-category-block mb-5">
+          <h2 class="faq-category-title"><i class="bi bi-truck text-primary"></i> Orders &amp; Shipping</h2>
+          
+          <div class="accordion accordion-custom" id="faqOrdersAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqOrderH1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqOrderC1" aria-expanded="false" aria-controls="faqOrderC1">
+                  How long will it take to receive my Lumina order?
+                </button>
+              </h3>
+              <div id="faqOrderC1" class="accordion-collapse collapse" aria-labelledby="faqOrderH1" data-bs-parent="#faqOrdersAccordion">
+                <div class="accordion-body">
+                  Orders are processed and packaged within 24 to 48 business hours. Standard domestic delivery typically takes 3 to 5 business days, while Express priority delivery takes 1 to 2 business days.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqOrderH2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqOrderC2" aria-expanded="false" aria-controls="faqOrderC2">
+                  Do you offer free shipping?
+                </button>
+              </h3>
+              <div id="faqOrderC2" class="accordion-collapse collapse" aria-labelledby="faqOrderH2" data-bs-parent="#faqOrdersAccordion">
+                <div class="accordion-body">
+                  Yes, standard carbon-neutral delivery is 100% free on all orders over $75. For orders below $75, standard shipping is flat $9.00.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqOrderH3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqOrderC3" aria-expanded="false" aria-controls="faqOrderC3">
+                  Is your packaging sustainable?
+                </button>
+              </h3>
+              <div id="faqOrderC3" class="accordion-collapse collapse" aria-labelledby="faqOrderH3" data-bs-parent="#faqOrdersAccordion">
+                <div class="accordion-body">
+                  Every parcel is shipped in 100% plastic-free, recyclable molded pulp containers and unbleached kraft paper boxes sealed with water-activated paper tape.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Group 2: Returns & Refunds -->
+        <div class="faq-category-block mb-5">
+          <h2 class="faq-category-title"><i class="bi bi-arrow-counterclockwise text-primary"></i> Returns &amp; Refunds</h2>
+          
+          <div class="accordion accordion-custom" id="faqReturnsAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqReturnH1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqReturnC1" aria-expanded="false" aria-controls="faqReturnC1">
+                  What is your return policy?
+                </button>
+              </h3>
+              <div id="faqReturnC1" class="accordion-collapse collapse" aria-labelledby="faqReturnH1" data-bs-parent="#faqReturnsAccordion">
+                <div class="accordion-body">
+                  We offer a 30-day hassle-free return window. If you are not completely satisfied with your items, contact our concierge team for a pre-paid return shipping label.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqReturnH2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqReturnC2" aria-expanded="false" aria-controls="faqReturnC2">
+                  When will my refund be processed?
+                </button>
+              </h3>
+              <div id="faqReturnC2" class="accordion-collapse collapse" aria-labelledby="faqReturnH2" data-bs-parent="#faqReturnsAccordion">
+                <div class="accordion-body">
+                  Once your return arrives at our studio and is inspected, your refund will be issued back to your original payment method within 3 to 5 business days.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Group 3: Payments & Security -->
+        <div class="faq-category-block mb-5">
+          <h2 class="faq-category-title"><i class="bi bi-shield-check text-primary"></i> Payments &amp; Security</h2>
+          
+          <div class="accordion accordion-custom" id="faqPaymentsAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqPayH1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPayC1" aria-expanded="false" aria-controls="faqPayC1">
+                  What payment methods are accepted?
+                </button>
+              </h3>
+              <div id="faqPayC1" class="accordion-collapse collapse" aria-labelledby="faqPayH1" data-bs-parent="#faqPaymentsAccordion">
+                <div class="accordion-body">
+                  We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and Apple Pay through our secure 256-bit encrypted gateway.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqPayH2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqPayC2" aria-expanded="false" aria-controls="faqPayC2">
+                  Is my payment information securely protected?
+                </button>
+              </h3>
+              <div id="faqPayC2" class="accordion-collapse collapse" aria-labelledby="faqPayH2" data-bs-parent="#faqPaymentsAccordion">
+                <div class="accordion-body">
+                  Yes, Lumina utilizes PCI-DSS compliant encryption protocols. Your card details are never stored on our servers.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Group 4: Product Care & Materials -->
+        <div class="faq-category-block mb-5">
+          <h2 class="faq-category-title"><i class="bi bi-flower1 text-primary"></i> Product Care &amp; Materials</h2>
+          
+          <div class="accordion accordion-custom" id="faqCareAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqCareH1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCareC1" aria-expanded="false" aria-controls="faqCareC1">
+                  How should I clean my handcrafted ceramic vases and mugs?
+                </button>
+              </h3>
+              <div id="faqCareC1" class="accordion-collapse collapse" aria-labelledby="faqCareH1" data-bs-parent="#faqCareAccordion">
+                <div class="accordion-body">
+                  For stoneware vases, wipe with a soft damp cloth. Stoneware mugs are dishwasher safe, though hand-washing with gentle botanical soap preserves the glaze luster longest.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faqCareH2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCareC2" aria-expanded="false" aria-controls="faqCareC2">
+                  What is included in the 2-Year Artisan Warranty?
+                </button>
+              </h3>
+              <div id="faqCareC2" class="accordion-collapse collapse" aria-labelledby="faqCareH2" data-bs-parent="#faqCareAccordion">
+                <div class="accordion-body">
+                  Our warranty covers structural defects in materials and craftsmanship across all furniture, ceramics, leather accessories, and electronic desk tools for two full years from date of delivery.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Still Have Questions Banner -->
+        <div class="faq-cta-banner">
+          <h3 class="fs-4 fw-bold mb-2">Still Have Unanswered Questions?</h3>
+          <p class="text-muted mb-4 max-w-500 mx-auto">Our concierge support team is here to assist with product advice, custom orders, or shipping inquiries.</p>
+          <a href="contact.html" class="btn btn-primary-lumina">
+            Contact Support <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Component -->
+  <footer class="lumina-footer">
+    <div class="container">
+      <div class="row g-5">
+        
+        <!-- Left Column: Brand / About -->
+        <div class="col-lg-4 col-md-6">
+          <a href="index.html" class="brand-logo text-decoration-none mb-3">
+            <div class="brand-icon">
+              <i class="bi bi-asterisk"></i>
+            </div>
+            <span>Lumina</span>
+          </a>
+          <div class="footer-tagline">Thoughtfully Curated Goods for Everyday Living</div>
+          <p class="footer-promise">
+            Bringing serenity, tactile joy, and functional elegance to everyday homes through enduring materials and mindful craftsmanship.
+          </p>
+        </div>
+
+        <!-- Middle Column: Quick Links -->
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-col-title">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+
+        <!-- Right Column: Contact & Social -->
+        <div class="col-lg-4 col-md-12">
+          <div class="footer-col-title">Contact &amp; Connect</div>
+          <div class="footer-contact-item">
+            <i class="bi bi-envelope"></i>
+            <a href="mailto:mushfiqurrahmanjitu905@gmail.com">mushfiqurrahmanjitu905@gmail.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-telephone"></i>
+            <a href="tel:+8801979788761">+8801979788761</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-whatsapp"></i>
+            <a href="https://wa.me/8801979788761" target="_blank" rel="noopener noreferrer">WhatsApp: +8801979788761</a>
+          </div>
+
+          <div class="social-links-row">
+            <a href="https://www.facebook.com/profile.php?id=61593615472090" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/mr.jitu.905/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.threads.com/@mr.jitu.905" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Threads">
+              <i class="bi bi-threads"></i>
+            </a>
+            <a href="https://x.com/mrjitu905" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/mrjitu905/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://github.com/mr-jitu-905" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="footer-bottom-bar d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+        <div>&copy; 2026 Lumina. All rights reserved.</div>
+        <div class="footer-developer-credit">
+          This website is developed by <a href="https://jitu.gitlinkitsolutions.com/" target="_blank" rel="noopener noreferrer">Mushfiqur Rahman Jitu</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-search-content p-4">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <h5 class="fw-bold mb-0">Search Lumina Catalog</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="search-input-box mb-3">
+          <i class="bi bi-search search-icon-inside"></i>
+          <input type="text" id="siteSearchInput" placeholder="Search for chairs, vases, cotton tees, gadgets..." autocomplete="off">
+        </div>
+        <div id="searchResultsContainer" class="mt-2" style="max-height: 320px; overflow-y: auto;">
+          <p class="text-muted text-center py-4 mb-0">Type at least 2 characters to search products...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container-custom"></div>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/faq.js"></script>
+</body>
+</html>

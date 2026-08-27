@@ -1,0 +1,539 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ceramic Minimalist Vase Set - Lumina</title>
+  <meta name="description" content="Handcrafted from fine stoneware clay with a tactile matte textured glaze. The Ceramic Minimalist Vase Set brings effortless calm to any room.">
+  <meta name="keywords" content="Ceramic Minimalist Vase Set, Lumina vase, handmade stoneware, modern home decor">
+  
+  <meta property="og:title" content="Ceramic Minimalist Vase Set - Lumina">
+  <meta property="og:description" content="Handcrafted stoneware clay with tactile matte glaze for intentional living spaces.">
+  <meta property="og:type" content="product">
+  <meta property="og:url" content="https://lumina.com/product-detail.html">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/product-detail.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="lumina-header py-3">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between">
+        
+        <!-- Brand Logo -->
+        <a href="index.html" class="brand-logo text-decoration-none">
+          <div class="brand-icon">
+            <i class="bi bi-asterisk"></i>
+          </div>
+          <span>Lumina</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="d-none d-lg-flex align-items-center gap-1">
+          <a href="index.html" class="nav-link-custom">Home</a>
+          <a href="shop.html" class="nav-link-custom">Shop</a>
+          
+          <div class="dropdown">
+            <a class="nav-link-custom dropdown-toggle text-decoration-none" href="categories.html" id="categoriesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Categories
+            </a>
+            <ul class="dropdown-menu dropdown-menu-custom shadow-sm" aria-labelledby="categoriesDropdown">
+              <li><a class="dropdown-item dropdown-item-custom" href="categories.html"><i class="bi bi-grid"></i> All Categories</a></li>
+              <li><hr class="dropdown-divider my-1"></li>
+              <li><a class="dropdown-item dropdown-item-custom" href="home-living.html"><i class="bi bi-house-door"></i> Home &amp; Living</a></li>
+              <li><a class="dropdown-item dropdown-item-custom" href="fashion.html"><i class="bi bi-bag"></i> Fashion</a></li>
+              <li><a class="dropdown-item dropdown-item-custom" href="tech-gadgets.html"><i class="bi bi-laptop"></i> Tech &amp; Gadgets</a></li>
+            </ul>
+          </div>
+
+          <a href="about.html" class="nav-link-custom">About</a>
+          <a href="blog.html" class="nav-link-custom">Blog</a>
+          <a href="contact.html" class="nav-link-custom">Contact</a>
+        </nav>
+
+        <!-- Right Header Actions -->
+        <div class="d-flex align-items-center gap-2">
+          <!-- Search Trigger Button -->
+          <button class="header-action-btn" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search">
+            <i class="bi bi-search"></i>
+          </button>
+
+          <!-- Cart Button -->
+          <a href="cart.html" class="header-action-btn text-decoration-none" aria-label="Cart">
+            <i class="bi bi-bag"></i>
+            <span class="cart-count-badge">0</span>
+          </a>
+
+          <!-- Account Button -->
+          <a href="account.html" class="header-action-btn text-decoration-none" aria-label="Account" title="Account">
+            <i class="bi bi-person"></i>
+          </a>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button class="header-action-btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open Navigation">
+            <i class="bi bi-list fs-5"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas Navigation Drawer -->
+  <div class="offcanvas offcanvas-start offcanvas-custom" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header border-bottom">
+      <a href="index.html" class="brand-logo text-decoration-none">
+        <div class="brand-icon">
+          <i class="bi bi-asterisk"></i>
+        </div>
+        <span>Lumina</span>
+      </a>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-4">
+      <div class="d-flex flex-column gap-1 mb-4">
+        <a href="index.html" class="mobile-nav-link"><span>Home</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        <a href="shop.html" class="mobile-nav-link"><span>Shop All</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        
+        <div class="accordion accordion-flush" id="mobileCategoriesAccordion">
+          <div class="accordion-item border-0">
+            <h2 class="accordion-header" id="headingCategories">
+              <button class="accordion-button collapsed px-3 py-3 fw-semibold bg-transparent" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCategories" aria-expanded="false" aria-controls="collapseCategories">
+                Categories
+              </button>
+            </h2>
+            <div id="collapseCategories" class="accordion-collapse collapse" aria-labelledby="headingCategories" data-bs-parent="#mobileCategoriesAccordion">
+              <div class="accordion-body p-0 ps-3">
+                <a href="categories.html" class="mobile-nav-link py-2 text-sm">All Categories</a>
+                <a href="home-living.html" class="mobile-nav-link py-2 text-sm">Home &amp; Living</a>
+                <a href="fashion.html" class="mobile-nav-link py-2 text-sm">Fashion</a>
+                <a href="tech-gadgets.html" class="mobile-nav-link py-2 text-sm">Tech &amp; Gadgets</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="about.html" class="mobile-nav-link"><span>About</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        <a href="blog.html" class="mobile-nav-link"><span>Blog</span> <i class="bi bi-chevron-right text-muted"></i></a>
+        <a href="contact.html" class="mobile-nav-link"><span>Contact</span> <i class="bi bi-chevron-right text-muted"></i></a>
+      </div>
+
+      <div class="border-top pt-3">
+        <div class="text-xs fw-bold text-uppercase text-muted mb-2">Direct Contact</div>
+        <div class="text-sm text-muted mb-1"><i class="bi bi-envelope me-2 text-primary"></i> mushfiqurrahmanjitu905@gmail.com</div>
+        <div class="text-sm text-muted"><i class="bi bi-telephone me-2 text-primary"></i> +8801979788761</div>
+      </div>
+    </div>
+  </div>
+
+  <main class="py-5">
+    <div class="container">
+      
+      <!-- Breadcrumbs -->
+      <nav class="breadcrumb-custom" aria-label="breadcrumb">
+        <a href="index.html">Home</a> &nbsp;/&nbsp; 
+        <a href="shop.html">Shop</a> &nbsp;/&nbsp; 
+        <a href="home-living.html">Home &amp; Living</a> &nbsp;/&nbsp; 
+        <span class="text-dark fw-semibold">Ceramic Minimalist Vase Set</span>
+      </nav>
+
+      <!-- Main Product Details Grid -->
+      <div class="row g-5 mb-5">
+        
+        <!-- Left: Image Gallery -->
+        <div class="col-lg-6">
+          <div class="product-main-gallery">
+            <img id="productMainImage" src="https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?auto=format&fit=crop&w=800&q=80" alt="Ceramic Minimalist Vase Set" class="product-main-img">
+          </div>
+          
+          <div class="gallery-thumbs-row">
+            <div class="gallery-thumb-item active">
+              <img src="https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?auto=format&fit=crop&w=800&q=80" alt="Vase Thumbnail 1">
+            </div>
+            <div class="gallery-thumb-item">
+              <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=80" alt="Vase Thumbnail 2">
+            </div>
+            <div class="gallery-thumb-item">
+              <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80" alt="Vase Thumbnail 3">
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Purchasing Controls & Info -->
+        <div class="col-lg-6">
+          <span class="detail-category-badge"><i class="bi bi-award"></i> Best Seller &bull; Home &amp; Living</span>
+          <h1 class="detail-product-title">Ceramic Minimalist Vase Set</h1>
+          
+          <div class="detail-rating-row">
+            <div class="detail-stars">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <a href="#reviews-tab" class="detail-reviews-link">4.9 (38 verified reviews)</a>
+          </div>
+
+          <div class="detail-price">$48.00</div>
+
+          <p class="detail-description-short">
+            Hand-thrown from natural stoneware clay with an unglazed chalk-matte finish. This duo of architectural silhouette vases introduces gentle sculptural organic presence to coffee tables, shelving, and dining areas.
+          </p>
+
+          <!-- Color / Finish Selector -->
+          <div class="mb-4">
+            <div class="variant-label">Finish / Shade: <span id="selectedColorLabel" class="text-primary fw-bold">Oatmeal White</span></div>
+            <div class="d-flex align-items-center gap-2">
+              <button class="color-swatch-btn active" data-color="Oatmeal White" style="background-color: #F5F2EB;" title="Oatmeal White"></button>
+              <button class="color-swatch-btn" data-color="Charcoal Matte" style="background-color: #2D3748;" title="Charcoal Matte"></button>
+              <button class="color-swatch-btn" data-color="Terracotta Sand" style="background-color: #D97706;" title="Terracotta Sand"></button>
+            </div>
+          </div>
+
+          <!-- Quantity Stepper & Add to Cart -->
+          <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+            <div class="quantity-stepper">
+              <button class="stepper-btn" id="qtyMinus" aria-label="Decrease quantity"><i class="bi bi-dash"></i></button>
+              <input type="text" id="qtyInput" class="stepper-input" value="1" readonly>
+              <button class="stepper-btn" id="qtyPlus" aria-label="Increase quantity"><i class="bi bi-plus"></i></button>
+            </div>
+
+            <button id="addToCartBtn" class="btn btn-primary-lumina flex-grow-1">
+              <i class="bi bi-bag-plus"></i> Add to Cart
+            </button>
+
+            <button id="buyNowBtn" class="btn btn-outline-lumina">
+              Buy Now
+            </button>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="trust-badges-grid">
+            <div class="trust-badge-item">
+              <i class="bi bi-shield-check"></i>
+              <span>Secure 256-Bit SSL Checkout</span>
+            </div>
+            <div class="trust-badge-item">
+              <i class="bi bi-truck"></i>
+              <span>Free Shipping over $75</span>
+            </div>
+            <div class="trust-badge-item">
+              <i class="bi bi-arrow-counterclockwise"></i>
+              <span>30-Day Hassle-Free Returns</span>
+            </div>
+            <div class="trust-badge-item">
+              <i class="bi bi-patch-check"></i>
+              <span>2-Year Artisan Warranty</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Details Tabs Accordion Section -->
+      <section class="mb-5">
+        <ul class="nav nav-tabs nav-tabs-lumina" id="productDetailTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="desc-tab" data-bs-toggle="tab" data-bs-target="#desc-tab-pane" type="button" role="tab" aria-controls="desc-tab-pane" aria-selected="true">Description</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="specs-tab" data-bs-toggle="tab" data-bs-target="#specs-tab-pane" type="button" role="tab" aria-controls="specs-tab-pane" aria-selected="false">Specifications</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="shipping-tab" data-bs-toggle="tab" data-bs-target="#shipping-tab-pane" type="button" role="tab" aria-controls="shipping-tab-pane" aria-selected="false">Shipping &amp; Care</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews-tab-pane" type="button" role="tab" aria-controls="reviews-tab-pane" aria-selected="false">Customer Reviews (38)</button>
+          </li>
+        </ul>
+
+        <div class="tab-content" id="productDetailTabsContent">
+          <!-- Description -->
+          <div class="tab-pane fade show active tab-content-box" id="desc-tab-pane" role="tabpanel" aria-labelledby="desc-tab" tabindex="0">
+            <h3 class="fs-5 fw-bold mb-3">Honest Materials, Architectural Elegance</h3>
+            <p class="text-muted mb-3">
+              The Lumina Minimalist Vase Set celebrates the tactile beauty of raw ceramics. Each piece is wheel-turned by skilled ceramic artists in small batches, dried naturally in warm air, and kiln-fired at extreme temperatures to ensure dense structural durability.
+            </p>
+            <p class="text-muted mb-0">
+              The exterior features a subtle matte texture that feels warm to the touch, while the interior is fully glazed to guarantee 100% water tightness for fresh floral arrangements or dried botanicals.
+            </p>
+          </div>
+
+          <!-- Specifications -->
+          <div class="tab-pane fade tab-content-box" id="specs-tab-pane" role="tabpanel" aria-labelledby="specs-tab" tabindex="0">
+            <h3 class="fs-5 fw-bold mb-3">Product Specifications</h3>
+            <div class="table-responsive">
+              <table class="table table-borderless mb-0">
+                <tbody>
+                  <tr>
+                    <th class="ps-0 text-muted" style="width: 200px;">Dimensions</th>
+                    <td>Large: 9.5" H &times; 4.8" W &bull; Small: 6.2" H &times; 3.9" W</td>
+                  </tr>
+                  <tr>
+                    <th class="ps-0 text-muted">Weight</th>
+                    <td>Combined weight: 1.85 kg</td>
+                  </tr>
+                  <tr>
+                    <th class="ps-0 text-muted">Material</th>
+                    <td>High-fire stoneware clay, non-toxic mineral glaze</td>
+                  </tr>
+                  <tr>
+                    <th class="ps-0 text-muted">Waterproof</th>
+                    <td>Yes, 100% watertight glazed interior</td>
+                  </tr>
+                  <tr>
+                    <th class="ps-0 text-muted">Origin</th>
+                    <td>Handcrafted in Portugal</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Shipping & Care -->
+          <div class="tab-pane fade tab-content-box" id="shipping-tab-pane" role="tabpanel" aria-labelledby="shipping-tab" tabindex="0">
+            <h3 class="fs-5 fw-bold mb-3">Shipping &amp; Maintenance</h3>
+            <p class="text-muted mb-3">
+              <strong>Shipping:</strong> Ships within 24–48 hours in 100% plastic-free recycled molded pulp packaging. Free standard delivery on orders over $75.
+            </p>
+            <p class="text-muted mb-0">
+              <strong>Care Instructions:</strong> Wipe exterior with a soft dry or damp cloth. For deep cleaning, hand wash with mild botanical soap and warm water. Avoid harsh abrasive scouring pads.
+            </p>
+          </div>
+
+          <!-- Customer Reviews -->
+          <div class="tab-pane fade tab-content-box" id="reviews-tab-pane" role="tabpanel" aria-labelledby="reviews-tab" tabindex="0">
+            <div class="d-flex align-items-center justify-content-between mb-4">
+              <h3 class="fs-5 fw-bold mb-0">Verified Customer Reviews</h3>
+              <span class="text-xs fw-bold text-success"><i class="bi bi-shield-check"></i> 100% Verified Purchases</span>
+            </div>
+
+            <!-- Review 1 -->
+            <div class="review-item-card">
+              <div class="d-flex align-items-center justify-content-between mb-1">
+                <span class="fw-bold">Elena R.</span>
+                <span class="text-muted text-xs">2 weeks ago</span>
+              </div>
+              <div class="text-warning fs-6 mb-2">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <p class="text-muted text-sm mb-0">
+                "The texture of these vases in person is breathtaking. The matte white finish catches afternoon light so peacefully. Outstanding packaging as well!"
+              </p>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-item-card">
+              <div class="d-flex align-items-center justify-content-between mb-1">
+                <span class="fw-bold">Marcus T.</span>
+                <span class="text-muted text-xs">1 month ago</span>
+              </div>
+              <div class="text-warning fs-6 mb-2">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <p class="text-muted text-sm mb-0">
+                "Substantial weight, zero flaws, and perfectly proportioned. They completely elevated my bookshelf setup."
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Related Products Row -->
+      <section class="mt-5 pt-4 border-top">
+        <div class="d-flex align-items-center justify-content-between mb-4">
+          <h2 class="fs-4 fw-bold mb-0">You May Also Like</h2>
+          <a href="shop.html" class="text-primary fw-bold text-sm text-decoration-none">Explore All <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+        <div class="row g-4">
+          <!-- Item 1 -->
+          <div class="col-6 col-md-4 col-lg-4">
+            <div class="product-card">
+              <div class="product-thumb-box">
+                <span class="product-badge-tag">Eco Friendly</span>
+                <a href="product-detail.html"><img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=80" alt="Pure Linen Throw Blanket"></a>
+                <button class="quick-add-btn" data-id="2" title="Add to Cart" aria-label="Add to Cart"><i class="bi bi-bag-plus"></i></button>
+              </div>
+              <div class="product-info">
+                <div class="product-category-label">Home &amp; Living</div>
+                <a href="product-detail.html" class="product-name text-decoration-none">Pure Linen Throw Blanket</a>
+                <div class="product-rating-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                  <span class="rating-count">(24)</span>
+                </div>
+                <div class="product-price-row">
+                  <div class="product-price">$65.00</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="col-6 col-md-4 col-lg-4">
+            <div class="product-card">
+              <div class="product-thumb-box">
+                <span class="product-badge-tag">Popular</span>
+                <a href="product-detail.html"><img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80" alt="Aromatherapy Stone Diffuser"></a>
+                <button class="quick-add-btn" data-id="4" title="Add to Cart" aria-label="Add to Cart"><i class="bi bi-bag-plus"></i></button>
+              </div>
+              <div class="product-info">
+                <div class="product-category-label">Home &amp; Living</div>
+                <a href="product-detail.html" class="product-name text-decoration-none">Aromatherapy Stone Diffuser</a>
+                <div class="product-rating-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                  <span class="rating-count">(31)</span>
+                </div>
+                <div class="product-price-row">
+                  <div class="product-price">$54.00</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="col-6 col-md-4 col-lg-4">
+            <div class="product-card">
+              <div class="product-thumb-box">
+                <span class="product-badge-tag">Staff Pick</span>
+                <a href="product-detail.html"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80" alt="Handcrafted Stoneware Mug"></a>
+                <button class="quick-add-btn" data-id="5" title="Add to Cart" aria-label="Add to Cart"><i class="bi bi-bag-plus"></i></button>
+              </div>
+              <div class="product-info">
+                <div class="product-category-label">Home &amp; Living</div>
+                <a href="product-detail.html" class="product-name text-decoration-none">Handcrafted Stoneware Mug</a>
+                <div class="product-rating-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <span class="rating-count">(72)</span>
+                </div>
+                <div class="product-price-row">
+                  <div class="product-price">$26.00</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer Component -->
+  <footer class="lumina-footer">
+    <div class="container">
+      <div class="row g-5">
+        
+        <!-- Left Column: Brand / About -->
+        <div class="col-lg-4 col-md-6">
+          <a href="index.html" class="brand-logo text-decoration-none mb-3">
+            <div class="brand-icon">
+              <i class="bi bi-asterisk"></i>
+            </div>
+            <span>Lumina</span>
+          </a>
+          <div class="footer-tagline">Thoughtfully Curated Goods for Everyday Living</div>
+          <p class="footer-promise">
+            Bringing serenity, tactile joy, and functional elegance to everyday homes through enduring materials and mindful craftsmanship.
+          </p>
+        </div>
+
+        <!-- Middle Column: Quick Links -->
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-col-title">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+
+        <!-- Right Column: Contact & Social -->
+        <div class="col-lg-4 col-md-12">
+          <div class="footer-col-title">Contact &amp; Connect</div>
+          <div class="footer-contact-item">
+            <i class="bi bi-envelope"></i>
+            <a href="mailto:mushfiqurrahmanjitu905@gmail.com">mushfiqurrahmanjitu905@gmail.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-telephone"></i>
+            <a href="tel:+8801979788761">+8801979788761</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-whatsapp"></i>
+            <a href="https://wa.me/8801979788761" target="_blank" rel="noopener noreferrer">WhatsApp: +8801979788761</a>
+          </div>
+
+          <div class="social-links-row">
+            <a href="https://www.facebook.com/profile.php?id=61593615472090" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/mr.jitu.905/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.threads.com/@mr.jitu.905" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Threads">
+              <i class="bi bi-threads"></i>
+            </a>
+            <a href="https://x.com/mrjitu905" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/mrjitu905/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://github.com/mr-jitu-905" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="footer-bottom-bar d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+        <div>&copy; 2026 Lumina. All rights reserved.</div>
+        <div class="footer-developer-credit">
+          This website is developed by <a href="https://jitu.gitlinkitsolutions.com/" target="_blank" rel="noopener noreferrer">Mushfiqur Rahman Jitu</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-search-content p-4">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <h5 class="fw-bold mb-0">Search Lumina Catalog</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="search-input-box mb-3">
+          <i class="bi bi-search search-icon-inside"></i>
+          <input type="text" id="siteSearchInput" placeholder="Search for chairs, vases, cotton tees, gadgets..." autocomplete="off">
+        </div>
+        <div id="searchResultsContainer" class="mt-2" style="max-height: 320px; overflow-y: auto;">
+          <p class="text-muted text-center py-4 mb-0">Type at least 2 characters to search products...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container-custom"></div>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/product-detail.js"></script>
+</body>
+</html>
